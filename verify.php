@@ -1,6 +1,6 @@
 <?php
 
-$secret = "ここにシークレットキー";
+$secret = "6Lc488AsAAAAAKyH1pLA-UcOWIBFgmEsC0UobGIQ";
 $response = $_POST['g-recaptcha-response'];
 
 $verify = file_get_contents(
